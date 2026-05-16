@@ -1,0 +1,8 @@
+Model       : CalibratedClassifierCV(LinearSVC)
+Accuracy    : 0.9916
+CV Accuracy : 0.9993 ± 0.0005
+Roles       : 32
+Train size  : 1600
+Test size   : 2021
+Vocabulary  : 5000
+Classes     : Ai Researcher, Ar/Vr Developer, Blockchain Developer, Business Analyst, Cloud Architect, Cloud Engineer, Content Writer, Cybersecurity Analyst, Data Analyst, Data Architect, Data Engineer, Data Scientist, Database Administrator, Devops Engineer, Digital Marketing Specialist, E-Commerce Specialist, Full Stack Developer, Game Developer, Human Resources Specialist, It Support Specialist, Machine Learning Engineer, Mobile App Developer, Product Manager, Project Manager, Qa Engineer, Robotics Engineer, Software Developer, Software Engineer, System Administrator, Ui Designer, Ui Engineer, Ux Designer

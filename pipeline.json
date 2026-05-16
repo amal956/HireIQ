@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Souhan",
+    "role": "Project Manager",
+    "status": "Hold",
+    "overall": 9.2,
+    "jd_score": 0,
+    "exp": 1,
+    "edu": "Bachelors",
+    "email": "SOUHAN619@gmail.com",
+    "skills": [
+      "communication"
+    ],
+    "added": "2026-05-01 15:23",
+    "updated": null
+  },
+  {
+    "name": "John Matthews",
+    "role": "Data Scientist",
+    "status": "Accepted",
+    "overall": 82.5,
+    "jd_score": 0,
+    "exp": 5,
+    "edu": "Masters",
+    "email": "john.matthews@gmail.com",
+    "skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "nlp",
+      "tensorflow",
+      "pytorch",
+      "scikit-learn",
+      "pandas",
+      "numpy",
+      "sql"
+    ],
+    "added": "2026-05-02 10:28",
+    "updated": null
+  },
+  {
+    "name": "John_Matthews",
+    "role": "Machine Learning Engineer",
+    "status": "Accepted",
+    "overall": 59.0,
+    "jd_score": 24.4,
+    "exp": 5,
+    "edu": "Masters",
+    "email": "john.matthews@gmail.com",
+    "skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "nlp",
+      "tensorflow",
+      "pytorch",
+      "scikit-learn",
+      "pandas",
+      "numpy",
+      "sql"
+    ],
+    "added": "2026-05-02 11:30",
+    "updated": null
+  }
+]
